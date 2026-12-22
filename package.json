@@ -78,7 +78,7 @@
     "bs58check": "^3",
     "chart.js": "^4.4.2",
     "env-cmd": "^10.1.0",
-    "eslint": "8.28.0",
+    "eslint": "8.57.1",
     "eslint-config-next": "15.5.31",
     "formik": "2.4.1",
     "luxon": "^3.2.1",
