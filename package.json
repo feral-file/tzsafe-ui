@@ -26,6 +26,9 @@
     "**/*": "prettier --write --ignore-unknown pages/ components/ context/ types/ versioned/ utils/"
   },
   "overrides": {
+    "miniflare": {
+      "ws": "^8.23.4"
+    },
     "@stablelib/binary": "1.0.1",
     "@stablelib/blake2b": "1.0.1",
     "@stablelib/bytes": "1.0.1",
@@ -39,7 +42,12 @@
     "@stablelib/utf8": "1.0.2",
     "@stablelib/wipe": "1.0.1",
     "@stablelib/x25519": "1.0.3",
-    "@stablelib/x25519-session": "1.0.4"
+    "@stablelib/x25519-session": "1.0.4",
+    "glob@10": "^10.5.0",
+    "minimatch@9": "^9.0.9",
+    "next": {
+      "postcss": "^8.5.18"
+    }
   },
   "dependencies": {
     "@ecadlabs/beacon-sdk": "4.8.4-ecad",
@@ -68,17 +76,17 @@
     "chart.js": "^4.4.2",
     "env-cmd": "^10.1.0",
     "eslint": "8.28.0",
-    "eslint-config-next": "14.1.4",
+    "eslint-config-next": "14.2.35",
     "formik": "2.4.1",
     "luxon": "^3.2.1",
-    "next": "14.1.4",
+    "next": "14.2.35",
     "node-fetch": "^2.7.0",
     "react": "18.2.0",
     "react-chartjs-2": "^5.2.0",
     "react-dom": "18.2.0",
     "tiny-emitter": "^2.1.0",
     "typescript": "4.9.3",
-    "uuid": "^9.0.0"
+    "uuid": "^11.1.1"
   },
   "devDependencies": {
     "@oxheadalpha/get-tez": "^1.0.7",
