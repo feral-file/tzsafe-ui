@@ -26,6 +26,9 @@
     "**/*": "prettier --write --ignore-unknown pages/ components/ context/ types/ versioned/ utils/"
   },
   "overrides": {
+    "miniflare": {
+      "ws": "^8.23.4"
+    },
     "@stablelib/binary": "1.0.1",
     "@stablelib/blake2b": "1.0.1",
     "@stablelib/bytes": "1.0.1",
