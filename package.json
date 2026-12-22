@@ -29,6 +29,9 @@
     "miniflare": {
       "ws": "^8.23.4"
     },
+    "@walletconnect/utils": {
+      "query-string": "^9.5.1"
+    },
     "@stablelib/binary": "1.0.1",
     "@stablelib/blake2b": "1.0.1",
     "@stablelib/bytes": "1.0.1",
@@ -43,10 +46,10 @@
     "@stablelib/wipe": "1.0.1",
     "@stablelib/x25519": "1.0.3",
     "@stablelib/x25519-session": "1.0.4",
-    "glob@10": "^10.5.0",
     "minimatch@9": "^9.0.9",
     "next": {
-      "postcss": "^8.5.18"
+      "postcss": "^8.5.18",
+      "sharp": "^0.35.5"
     }
   },
   "dependencies": {
@@ -76,10 +79,10 @@
     "chart.js": "^4.4.2",
     "env-cmd": "^10.1.0",
     "eslint": "8.28.0",
-    "eslint-config-next": "14.2.35",
+    "eslint-config-next": "15.5.31",
     "formik": "2.4.1",
     "luxon": "^3.2.1",
-    "next": "14.2.35",
+    "next": "15.5.31",
     "node-fetch": "^2.7.0",
     "react": "18.2.0",
     "react-chartjs-2": "^5.2.0",
